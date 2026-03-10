@@ -1,0 +1,10 @@
+{
+  "name": "my-real-app",
+  "version": "1.0.0",
+  "description": "My first real app on GitHub",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
